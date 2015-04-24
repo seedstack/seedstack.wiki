@@ -11,7 +11,7 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
     #export ftp_proxy=$http_proxy
     #export no_proxy=localhost
 
-## Babun SSH configuration
+## GitHub SSH configuration
 To use ssh commands, we suggest you to install a SSH key. Follow this [github documentation](https://help.github.com/articles/generating-ssh-keys/)
 
 ## SSH for git with proxy configuration
