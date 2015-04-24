@@ -28,6 +28,6 @@ In a babun command line, clone the repository:
 Before to start, fork the repository to your github environment:
 
     make setup-fork
-    Enter module name: seed module. For example: seed
-    Enter fork url: git seed url. For example: git@github.com:<username>/<seed git module>
+    Enter module name: <seed module>. For example: seed
+    Enter fork url: <git seed url>. For example: git@github.com:<username>/<seed git module>
 
