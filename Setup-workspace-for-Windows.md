@@ -17,12 +17,12 @@ To use ssh commands, we suggest you to install a SSH key. Follow this [github do
 ## Clone the github repository
 In a babun command line, clone the repository: 
 
-    git clone git@github.com:seedstack/seed.git
+    git clone git@github.com:seedstack/seedstack.git
 
-## Install and update the repository
+## Install the repository
 
-    make install
-    make update
+    cd seedstack
+    make init
 
 ## Fork the repository
 Before to start, fork the repository to your github environment:
