@@ -1,12 +1,12 @@
-## How can I contribute to SeedStack ?
+### How can I contribute to SeedStack ?
 
 We have a guide for this: [CONTRIBUTING.md](https://github.com/seedstack/seedstack/blob/master/CONTRIBUTING.md)
 
-## I wan't to add a new Plugin but I don't know how to ?
+### I wan't to add a new Plugin but I don't know how to ?
 
 See the [Nuun documentation](http://github.com/nuun-io/kernel/wiki).
 
-## My build fails because of `license-maven-plugin` how can I fix it ?
+### My build fails because of `license-maven-plugin` how can I fix it ?
 
 Usually it's because you forget to add the license header in your file. In this case run this command:
 
