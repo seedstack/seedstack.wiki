@@ -59,7 +59,7 @@ export GIT_SSH="/cygdrive/c/Program Files (x86)/PuTTY/plink.exe"
 ```
 
 ## Clone the SeedStack repository
-In a babun command line, clone the repository: 
+In a babun shell, clone the repository: 
 
     git clone git@github.com:seedstack/seedstack.git
 
