@@ -14,9 +14,11 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
     #export no_proxy=localhost
 
 ## GitHub SSH configuration
-We suggest you to use git with SSH. In order to setup a SSH config for GitHub, follow the [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/)
+We suggest you to use git with SSH. In order to setup a SSH config for GitHub, follow the [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/).
 
 ### SSH for git with proxy configuration
+Now to get git working with SSH behind a proxy, follow these additional steps.
+
 1. Putty installation
 
     To use git with a proxy configuration, add Putty into your windows environment. Putty can be download here: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
