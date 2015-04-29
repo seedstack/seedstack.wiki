@@ -56,7 +56,7 @@ To use ssh commands, we suggest you to install a SSH key. Follow this [GitHub do
 export GIT_SSH="/cygdrive/c/Program Files (x86)/PuTTY/plink.exe"
 ```
 
-## Clone the GitHub repository
+## Clone the SeedStack repository
 In a babun command line, clone the repository: 
 
     git clone git@github.com:seedstack/seedstack.git
