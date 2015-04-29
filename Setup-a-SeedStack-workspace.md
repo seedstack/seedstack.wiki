@@ -14,7 +14,7 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
     #export no_proxy=localhost
 
 ## GitHub SSH configuration
-To use ssh commands, we suggest you to install a SSH key. Follow this [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/)
+We suggest you to use git with SSH. In order to setup a SSH config for GitHub, follow the [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/)
 
 ### SSH for git with proxy configuration
 1. Putty installation
