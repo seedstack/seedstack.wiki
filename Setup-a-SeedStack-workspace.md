@@ -5,7 +5,7 @@ It will explains how to get good cygwin defaults, how to create a SSH key and re
 ## Install Babun
 Babun is a pre-configured cygwin which comes with a lot of interesting features. Download it here: http://babun.github.io/.
 
-## Babun proxy configuration
+### Babun proxy configuration
 Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the line below:
 
     #export http_proxy=http://<user>:<password>@<url>:<port>
@@ -16,7 +16,7 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
 ## GitHub SSH configuration
 To use ssh commands, we suggest you to install a SSH key. Follow this [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/)
 
-## SSH for git with proxy configuration
+### SSH for git with proxy configuration
 1. Putty installation
 
     To use git with a proxy configuration, add Putty into your windows environment. Putty can be download here: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
