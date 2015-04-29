@@ -1,4 +1,6 @@
-This guide presents how to setup a SeedStack workspace in a Windows environement behind a proxy. So it explains how to get good cygwin defaults, how to create a SSH key and register it in your GitHub account. And finally get the stack working.
+If you are on Linux or OS X environment, this [README](https://github.com/seedstack/seedstack) should be enough. Otherwise, if you are on windows and especially behind an enterprise proxy, this guide is for you.
+
+It will explains how to get good cygwin defaults, how to create a SSH key and register it in your GitHub account. And finally get the stack working.
 
 ## Install Babun
 Babun is a pre-configured cygwin which comes with a lot of interesting features. Download it here: http://babun.github.io/.
@@ -70,4 +72,3 @@ Before to start, fork the repository to your github environment:
     make setup-fork
     Enter module name: <seed module>. For example: seed
     Enter fork url: <git seed url>. For example: git@github.com:<username>/<seed git module>
-
