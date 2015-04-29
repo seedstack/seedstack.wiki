@@ -14,7 +14,7 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
     #export no_proxy=localhost
 
 ## GitHub SSH configuration
-To use ssh commands, we suggest you to install a SSH key. Follow this [github documentation](https://help.github.com/articles/generating-ssh-keys/)
+To use ssh commands, we suggest you to install a SSH key. Follow this [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/)
 
 ## SSH for git with proxy configuration
 1. Putty installation
@@ -38,7 +38,7 @@ To use ssh commands, we suggest you to install a SSH key. Follow this [github do
     * Update the proxy configuration: tab _Connection/proxy_
     * Save this configuration in your default settings
 
-4. Add github server to _known_host_ file
+4. Add GitHub server to _known_host_ file
     * Run _putty.exe_
     * Host Name: git@github.com
     * Connection type: SSH
@@ -56,7 +56,7 @@ To use ssh commands, we suggest you to install a SSH key. Follow this [github do
 export GIT_SSH="/cygdrive/c/Program Files (x86)/PuTTY/plink.exe"
 ```
 
-## Clone the github repository
+## Clone the GitHub repository
 In a babun command line, clone the repository: 
 
     git clone git@github.com:seedstack/seedstack.git
@@ -67,7 +67,7 @@ In a babun command line, clone the repository:
     make init
 
 ## Fork the repository
-Before to start, fork the repository to your github environment:
+Before to start, fork the repository in your GitHub account:
 
     make setup-fork
     Enter module name: <seed module>. For example: seed
