@@ -20,28 +20,19 @@ mvn license:format
 
 ```xml
 <build>
-  <pluginManagement>
-    <plugins>
-      <plugin>
-        <groupId>com.mycila</groupId>
-        <artifactId>license-maven-plugin</artifactId>
-        <version>${mycila.license-maven-plugin.version}</version>
-        <configuration>
-          <excludes>
-            <exclude>**/**</exclude>
-          </excludes>
-          <strictCheck>false</strictCheck>
-        </configuration>
-      </plugin>
-      <plugin>
-        <groupId>org.codehaus.mojo</groupId>
-        <artifactId>license-maven-plugin</artifactId>
-        <version>${codehaus.license-maven-plugin.version}</version>
-        <configuration>
-          <failIfWarning>false</failIfWarning>
-        </configuration>
-      </plugin>
-    </plugins>
-  </pluginManagement>
+    <pluginManagement>
+        <plugins>
+           <plugin>
+               <groupId>com.mycila</groupId>
+               <artifactId>license-maven-plugin</artifactId>
+               <executions>
+                   <execution>
+                       <id>check-license-header</id>
+                       <phase>none</phase>
+                   </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </pluginManagement>
 </build>
 ```
