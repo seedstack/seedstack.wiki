@@ -64,9 +64,15 @@ In a babun shell, clone the repository:
     git clone git@github.com:seedstack/seedstack.git
 
 ## Install the repository
+You can initialize all submodules to the tip of their master branch and checkout it with the following commands:
 
     cd seedstack
-    make init
+    git submodule update --remote --recursive --init
+    git submodule foreach --recursive git checkout master
+
+Later, you may need to update all submodules to the tip of their master branch again:
+
+    git submodule update --remote --recursive
 
 ## Fork the repository
 Before to start, fork the repository in your GitHub account:
