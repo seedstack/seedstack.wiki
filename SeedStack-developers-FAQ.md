@@ -2,11 +2,21 @@
 
 We have a guide for this: [CONTRIBUTING.md](https://github.com/seedstack/seedstack/blob/master/CONTRIBUTING.md)
 
-### I wan't to add a new Plugin but I don't know how to ?
+### How to create a new plugin ?
 
 See the [Nuun documentation](http://github.com/nuun-io/kernel/wiki).
 
-### My build fails because of `license-maven-plugin` how can I fix it ?
+### What are the package name conventions ?
+
+The package naming conventions are the following. All the API in a module should be under a package named
+`org.seedstack.modulename` for an addons or `org.seedstack.seed.modulename` for a Seed module (same thing for the business framework).
+If an SPI is provider, it should be placed in a package `org.seedstack.modulename.spi`.
+
+All the internal classes should be under `org.seedstack.modulename.internal`. These classes will be hidden in Java 9 for now they should use the package visibility.
+
+It is possible to expose "beta" SPI to other modules in a package `org.seedstack.modulename.internal.spi`. These classes are not subject to backward compatibility, so this practice should be avoided when possible. 
+
+### Error with `license-maven-plugin`, how can I fix it ?
 
 - Usually it's because you **forget to add the license header** in your file. In this case run this command:
 
