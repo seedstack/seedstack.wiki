@@ -12,7 +12,7 @@ The package name conventions are the following.
 
 - All the API in a module should be under a package named `org.seedstack.modulename`, for instance `org.seedstack.security` or `org.seedstack.business`.
 
-- If an SPI is provider, it should be placed in a package `org.seedstack.modulename.spi`.
+- If an SPI is provided, it should be placed in a package `org.seedstack.modulename.spi`.
 
 - All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 for now they should use the package visibility.
 
