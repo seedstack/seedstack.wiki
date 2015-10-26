@@ -14,9 +14,11 @@ The package name conventions are the following.
 `org.seedstack.modulename` for an addons or `org.seedstack.seed.modulename` for a Seed module (same thing for the business framework).
 - If an SPI is provider, it should be placed in a package `org.seedstack.modulename.spi`.
 
-- All the internal classes should be under `org.seedstack.modulename.internal`. These classes will be hidden in Java 9 for now they should use the package visibility.
+- All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 for now they should use the package visibility.
 
 - It is possible to expose "beta" SPI to other modules in a package `org.seedstack.modulename.internal.spi`. These classes are not subject to backward compatibility, so this practice should be avoided when possible. 
+
+- A package `org.seedstack.seed.modulename.utils` can also be used when necessary. But should be avoided when possible.
 
 ```ini
 org.seedstack.modulename
@@ -25,6 +27,7 @@ org.seedstack.modulename.internal
 org.seedstack.modulename.internal.spi
 ```
 
+> If you are build an addons which is not part of the seedstack distribution replace the prefix `org.seedstack` by your own. But the conventions stay the same.
 
 ### Error with `license-maven-plugin`, how can I fix it ?
 
