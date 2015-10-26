@@ -10,8 +10,8 @@ See the [Nuun documentation](http://github.com/nuun-io/kernel/wiki).
 
 The package name conventions are the following. 
 
-- All the API in a module should be under a package named
-`org.seedstack.modulename` for an addons or `org.seedstack.seed.modulename` for a Seed module (same thing for the business framework).
+- All the API in a module should be under a package named `org.seedstack.modulename`, for instance `org.seedstack.security` or `org.seedstack.business`.
+
 - If an SPI is provider, it should be placed in a package `org.seedstack.modulename.spi`.
 
 - All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 for now they should use the package visibility.
