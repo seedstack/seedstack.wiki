@@ -18,6 +18,14 @@ The package name conventions are the following.
 
 - It is possible to expose "beta" SPI to other modules in a package `org.seedstack.modulename.internal.spi`. These classes are not subject to backward compatibility, so this practice should be avoided when possible. 
 
+```ini
+org.seedstack.modulename
+org.seedstack.modulename.spi
+org.seedstack.modulename.internal
+org.seedstack.modulename.internal.spi
+```
+
+
 ### Error with `license-maven-plugin`, how can I fix it ?
 
 - Usually it's because you **forget to add the license header** in your file. In this case run this command:
