@@ -10,21 +10,22 @@ See the [Nuun documentation](http://github.com/nuun-io/kernel/wiki).
 
 The package name conventions are the following. 
 
-- All the API in a module should be under a package named `org.seedstack.modulename`, for instance `org.seedstack.security` or `org.seedstack.business`.
+- All the API in a module should be under a package named `org.seedstack.modulename`, for instance `org.seedstack.security` or `org.seedstack.business`. If an API is exposed but not definitive yet, it still has to be in the root package but annotated with the `org.seedstack.beta` annotation.
 
 - If an SPI is provided, it should be placed in a package `org.seedstack.modulename.spi`.
 
-- All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 for now they should use the package visibility.
+- All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 and for now they should use the package visibility.
 
-- It is possible to expose "beta" SPI to other modules in a package `org.seedstack.modulename.internal.spi`. These classes are not subject to backward compatibility, so this practice should be avoided when possible. 
+- A package `org.seedstack.modulename.test` can provide classes for testing
 
-- A package `org.seedstack.seed.modulename.utils` can also be used when necessary. But should be avoided when possible.
+- A package `org.seedstack.modulename.utils` can also be used when necessary. But should be avoided when possible.
+
+
 
 ```ini
 org.seedstack.modulename
 org.seedstack.modulename.spi
 org.seedstack.modulename.internal
-org.seedstack.modulename.internal.spi
 ```
 
 > If you are build an addons which is not part of the seedstack distribution replace the prefix `org.seedstack` by your own. But the conventions stay the same.
