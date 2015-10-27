@@ -16,8 +16,6 @@ The package name conventions are the following.
 
 - All the internal classes should be under `org.seedstack.modulename.internal`. The internal package should be as flat as possible. These classes will be hidden in Java 9 and for now they should use the package visibility.
 
-- A package `org.seedstack.modulename.test` can provide classes for testing
-
 - A package `org.seedstack.modulename.utils` can also be used when necessary. But should be avoided when possible.
 
 
