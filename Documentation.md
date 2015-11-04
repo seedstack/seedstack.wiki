@@ -1,5 +1,13 @@
 ## Custom markup for Hugo
 
+**Java class reference**
+
+```html
+{{< java "fully.qualified.classname" "optional-prefix" >}}
+```
+
+For instance, optional prefix can be `@` to display this character before an annotation class.
+
 **Dependency**
 
 ```html
