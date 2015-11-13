@@ -25,7 +25,7 @@ You must update the source code with the next development version. For instance,
 
 If everythings ok, commit the modifications:
 
-    mvn version:commit
+    mvn versions:commit
     git commit -a -m "Update to next development version 2.1.1-SNAPSHOT"
 
 Push the commit.
