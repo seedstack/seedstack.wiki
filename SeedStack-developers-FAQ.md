@@ -57,3 +57,9 @@ mvn license:format
     </pluginManagement>
 </build>
 ```
+
+# Counting the number of tests
+
+It's always a pleasure to check the test count of your project. You can do so with the following one-line (provided that you have the awesome [ack](http://beyondgrep.com/) tool):
+
+    ack --java -c -l "@Test" | cut -d':' -f2 | awk '{x+=$0}END{print x}'
