@@ -5,7 +5,7 @@ It will explains how to get good cygwin defaults, how to create a SSH key and re
 ## Install Babun
 Babun is a pre-configured cygwin which comes with a lot of interesting features. Download it here: http://babun.github.io/.
 
-### Babun proxy configuration
+## Babun proxy configuration
 Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the line below:
 
     #export http_proxy=http://<user>:<password>@<url>:<port>
@@ -16,7 +16,7 @@ Add a proxy configuration if needed. Edit the ~/.babunrc file and uncomment the 
 ## GitHub SSH configuration
 We suggest you to use git with SSH. In order to setup a SSH config for GitHub, follow the [GitHub documentation](https://help.github.com/articles/generating-ssh-keys/).
 
-### SSH for git with proxy configuration
+## SSH for git with proxy configuration
 Now to get git working with SSH behind a proxy, follow these additional steps.
 
 1. Install Putty
@@ -63,7 +63,7 @@ In a babun shell, clone the repository:
 
     git clone git@github.com:seedstack/seedstack.git
 
-## Install the repository
+## Initialize submodules
 You can initialize all submodules to the tip of their master branch and checkout it with the following commands:
 
     cd seedstack
@@ -73,10 +73,3 @@ You can initialize all submodules to the tip of their master branch and checkout
 Later, you may need to update all submodules to the tip of their master branch again:
 
     git submodule update --remote --recursive
-
-## Fork the repository
-Before to start, fork the repository in your GitHub account:
-
-    make setup-fork
-    Enter module name: <seed module>. For example: seed
-    Enter fork url: <git seed url>. For example: git@github.com:<username>/<seed git module>
