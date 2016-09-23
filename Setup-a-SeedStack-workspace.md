@@ -58,18 +58,8 @@ Now to get git working with SSH behind a proxy, follow these additional steps.
 export GIT_SSH="/cygdrive/c/Program Files (x86)/PuTTY/plink.exe"
 ```
 
-## Clone the SeedStack repository
-In a babun shell, clone the repository: 
+## Clone repositories
 
-    git clone git@github.com:seedstack/seedstack.git
+You can now clone any repository, like the Java framework:
 
-## Initialize submodules
-You can initialize all submodules to the tip of their master branch and checkout it with the following commands:
-
-    cd seedstack
-    git submodule update --remote --recursive --init
-    git submodule foreach --recursive git checkout master
-
-Later, you may need to update all submodules to the tip of their master branch again:
-
-    git submodule update --remote --recursive
+    git clone git@github.com:seedstack/seed.git
