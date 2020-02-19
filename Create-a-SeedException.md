@@ -5,7 +5,7 @@ In order to create a SeedException start by creating a enum implementing `ErrorC
 ```java
 package org.seedstack.seed.core.internal.application;
 
-import org.seedstack.seed.core.api.ErrorCode;
+import org.seedstack.shed.exception.ErrorCode;
 
 enum ApplicationErrorCode implements ErrorCode {
     MISSING_APPLICATION_IDENTIFIER,
